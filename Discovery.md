@@ -8,7 +8,7 @@ that clusters it to useful information.
 The following describes a simple base system that distinguishes 3 and a half things. 
 Everything else would be explained to the system through these terms and other terms build on top of them.
 
-1. There is _it_: its body (this is _text_)
+1. There is _it_: its body (this is **text**)
 
 2. There are (references to) _other things_:
 
@@ -21,7 +21,7 @@ and
 
 - how it is related to other things (in different ways of relation)
 
-(all this is _con-text_)
+(all this is **con-text**)
 
 ### An Explanation
 #### How it came to be
