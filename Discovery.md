@@ -23,25 +23,25 @@ and
 
 (all this is **con-text**)
 
-### An Explanation
-#### How it came to be
+### Explanation by Example
+How it came to be
 - origin of author, time, location
 - genesis of version, predecessor, influences
 
-#### What it is?
+What it is?
 - visually 
 - formally (formality)
 - contentual
 - technically (technicality)
 - applicably (applicability) (what it is good/used for; an area of application)
 
-#### What or how to think about it?
+What or how to think about it?
 - intent of the author
 - critics, reviews, beliefs?
 
-#### How it is related to other things?
-There are connections between relations to other things
-Finally such references can be connected to each other.
+How it is related to other things?
+- There are connections between relations to other things
+- Finally such references can be connected to each other.
 
 As an example the who and the what, who beliefs what.
 
