@@ -104,7 +104,10 @@ and how to compose documents out of these?
 			chapter: [no: 1, book: .]
 		]
 
-in the chapter 1 document
+- `book` is marked as _it_ (of that document). 
+- as `chapter` is also a content tag (it is derived from `it`) the second pair implicitly describes something that should be included. But instead of giving a _key_ a term describes how to find it. It has a pair with the same `.` `book` pair and a `no` pair with value one.
+
+The document for chapter 1 could look like:
 
 		[
 			book: The birth and death of wiki
@@ -132,7 +135,7 @@ or use `(` and `)` for grouping and have `[{}]` available for values.
 - use `.` _this_ (refers to pair on the outer group with same name)
 - use `>` or `<` to mark a property we want to order by asc/desc
 - also allow ranges of numbers (like `1-3`) to select many in order including `*` to mean any
-- also allow sets/lists `{1 2 3 4 5}` or `[1 2 3 4 5]` (ambious problem)
+- also allow sets/lists `{1 2 3 4 5}` or `[1 2 3 4 5]` (ambiguity problem because of `[]`?)
 		
 		[
 			book: The beauty and the beast,
