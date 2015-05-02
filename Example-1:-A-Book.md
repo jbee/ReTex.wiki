@@ -12,14 +12,42 @@ This version uses
   -author: George Orwell
   -original language: English
 
-  -chapter: [-book: ~ -no: > ]
+  -part: [-book: ~ -no: > ]
 ]
 ```
 
 - The `book` is attributed with a `author` and `original language` reference.
 - The content of the book is similar to its title `Nineteen Eighty-Four`
-- Furthermore a order list of content is included where _it_ is the `chapter` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
+- A order list of content is included where _it_ is the `part` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
 
+```
+[
+  -book: Nineteen Eighty-Four
+  +part: Part One
+  -no: 1
+
+  -chapter: [-book: ~ -no: > ]
+]
+```
+- A order list of content is included where _it_ is the `chapter` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
+
+Alternatively the parts might be described _inline_ within the book.
+
+```
+[
+  +book: Nineteen Eighty-Four
+  -author: George Orwell
+  -original language: English
+
+  -part: Part One
+  [[-book: ~ -no: 1-8 ]]
+
+  -part: Part Two
+  [[-book: ~ -no: 1-10 ]]
+
+]
+```
+ 
 ```
 [
   -book: Nineteen Eighty-Four
