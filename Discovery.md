@@ -1,0 +1,138 @@
+1. There is _it_:
+- its body
+(this is text)
+
+2. There are _other things_ (references):
+
+Namely, _about it_:
+- how it came to be (origin, version)
+- what it is (and what it is not)
+- what and how to think about it
+and 
+- how it is related to other things (in different ways of relation)
+
+(all this is con-text)
+
+### How it came to be
+- origin of author, time, location
+- genesis of version, predecessor, influences
+
+### What it is?
+- visually 
+- formally (formality)
+- contentual
+- technically (technicality)
+- applicably (applicability) (what it is good/used for; an area of application)
+
+### What or how to think about it?
+- intent of the author
+- critics, reviews, beliefs?
+
+### How it is related to other things?
+There are connections between relations to other things
+Finally such references can be connected to each other.
+
+As an example the who and the what, who beliefs what.
+
+		[impression: beauty, subject: jan] 
+
+`jan` has an `impression` of `beauty` about _it_. 
+
+
+# Putting it all together
+
+		[body: 
+			this is a beautiful message
+			in multiple
+	
+			lines, with whitespace and comma
+			,
+			???: [impression: beauty, origin: [author: jan]] 
+			origin: [author: jan, year: 2014]
+			meaning: [author: jan, body: this acts as an example]
+		]
+
+separated by comma, a block is ended by having a common on a line of its own.
+
+how to express that a tag is 
+* _it_
+* about _it_
+* how _it_ related to the _other_
+maybe:
+* how it is _composed_ out of other things
+
+assuming each tag has one of these types the structure is clear
+
+		it
+			about-it: [it ...]
+			how-it-relates [it ...]
+
+how to explain the three different kinds? have a master control term?
+
+		[
+			it: ,
+			on: ,
+			rel: ,
+		]
+
+- `it` is content
+- `on` is about it
+- `rel` is related to it
+
+(key point is that the value can be left out saying - I don't know this in terms of a value but might be able to describe it in terms of other things)
+so we have these things that are related to a system or part of it but we don't
+know what they are either. nevertheless they are; and so we can refer to them 
+as a fix-point. The rest is convention. 
+
+and how to compose documents out of these?
+
+		[
+			!book: 
+						The birth and death of wiki
+			,
+			chapter: [no: 1, book: .]
+		]
+
+in the chapter 1 document
+
+		[
+			book: The birth and death of wiki
+			!chapter: 
+								caption of chapter 1
+			,
+			no: 1,
+			paragraph: fo bar
+			paragraph: baz
+			]
+		]
+			
+
+It could be like this: if content is defined in terms of its properties and none
+of them is a wild-card `?` than it should be a single match or it is considered 
+incomplete and is not included but made a choice.
+If on the other hand there is a wild-card than it is a list. 
+here it gets interesting having different semantics for lists, sets or sorting
+and how to include them (listing, plain, bullets, def-list)
+On the other hand sets could be used to distinguish single value from multiple.
+
+		[foo: { bar, baz }]
+
+or use `(` and `)` for grouping and have `[{}]` available for values. 
+- use `.` _this_ (refers to pair on the outer group with same name)
+- use `>` or `<` to mark a property we want to order by asc/desc
+- also allow ranges of numbers (like `1-3`) to select many in order including `*` to mean any
+- also allow sets/lists `{1 2 3 4 5}` or `[1 2 3 4 5]` (ambious problem)
+		
+		[
+			book: The beauty and the beast,
+			chapter: [book: ., no: >]
+		]
+
+the sequence in which those are given is the sequence of order appliance.
+- use `#` to insert the count/amount of something inline 
+
+		[body: there are #{book: ., unit: chapter} chapters]
+
+- use `{}` to do in-line things like links and counts.
+- have a marker (e.g. `!`) for the key that makes the unit, like chapter for a chapter of a book (this is just required when there are multiple content blocks that are not includes)
+- how to cherry-pick pairs from an include or transform it before it is included?
