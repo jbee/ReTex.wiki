@@ -151,6 +151,13 @@ the sequence in which those are given is the sequence of order appliance.
 - have a marker (e.g. `!`) for the key that makes the unit, like chapter for a chapter of a book (this is just required when there are multiple content blocks that are not includes)
 - how to cherry-pick pairs from an include or transform it before it is included?
 
+### Processing
+That is the answer to the question of how to transform content when it is included.
+Transformations could mean to filter, to extract, to decorate or rewrite.
+The main problem is to keep transformation flexible although they are descriptive. 
+That means there must be a fix set of supported transformation that can be applied.
+What and how they are applied is described within the include-term.
+
 ### Lists
 A include from a query has to point out how the result should be presented in
 terms of a concept. However as a default ordered searches use enumerated 
