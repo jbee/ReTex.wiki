@@ -1,43 +1,45 @@
-Insight:
+### Insight
 > There are far more aspects, dimensions, categories and other ways to look at data to cluster it to 
 > information than any very specific system could reflect and be easily usable by an untrained user.
 > Thus, the basis has to be very simplistic but allow to build any kind of way to look at textual data 
 > that clusters it to useful information.
 
+### Basis
 The following describes a simple base system that distinguishes 3 and a half things. 
 Everything else would be explained to the system through these terms and other terms build on top of them.
 
-1. There is _it_:
-- its body
-(this is text)
+1. There is _it_: its body (this is _text_)
 
-2. There are _other things_ (references):
+2. There are (references to) _other things_:
 
-Namely, _about it_:
+This is _about it_: It answers questions such as...
 - how it came to be (origin, version)
 - what it is (and what it is not)
 - what and how to think about it
+
 and 
+
 - how it is related to other things (in different ways of relation)
 
-(all this is con-text)
+(all this is _con-text_)
 
-### How it came to be
+### An Explanation
+#### How it came to be
 - origin of author, time, location
 - genesis of version, predecessor, influences
 
-### What it is?
+#### What it is?
 - visually 
 - formally (formality)
 - contentual
 - technically (technicality)
 - applicably (applicability) (what it is good/used for; an area of application)
 
-### What or how to think about it?
+#### What or how to think about it?
 - intent of the author
 - critics, reviews, beliefs?
 
-### How it is related to other things?
+#### How it is related to other things?
 There are connections between relations to other things
 Finally such references can be connected to each other.
 
@@ -48,7 +50,7 @@ As an example the who and the what, who beliefs what.
 `jan` has an `impression` of `beauty` about _it_. 
 
 
-# Putting it all together
+## A Model
 
 		[body: 
 			this is a beautiful message
