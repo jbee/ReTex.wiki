@@ -1,8 +1,8 @@
 ### Insight
-> There are far more aspects, dimensions, categories and other ways to look at data to cluster it to 
-> information than any very specific system could reflect and be easily usable by an untrained user.
-> Thus, the basis has to be very simplistic but allow to build any kind of way to look at textual data 
-> that clusters it to useful information.
+There are far more aspects, dimensions, categories and other ways to look at data to cluster it to 
+information than any very specific system could reflect and be easily usable by an untrained user.
+Thus, the basis has to be very simplistic but allow to build any kind of way to look at textual data 
+that clusters it to useful information.
 
 ### Basis
 The following describes a simple base system that distinguishes 3 and a half things. 
