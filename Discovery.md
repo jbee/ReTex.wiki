@@ -147,3 +147,30 @@ the sequence in which those are given is the sequence of order appliance.
 - use `{}` to do in-line things like links and counts.
 - have a marker (e.g. `!`) for the key that makes the unit, like chapter for a chapter of a book (this is just required when there are multiple content blocks that are not includes)
 - how to cherry-pick pairs from an include or transform it before it is included?
+
+### Lists
+A include from a query has to point out how the result should be presented in
+terms of a concept. However as a default ordered searches use enumerated 
+listings, the others bullet lists. But how to make tables where the attributes
+can be picked from the result objects, and declarations list?
+
+### Output & Formatting
+
+Have a 4th base key for _inline_ terms.
+Further attributes take care of the parsing and rendering description so that
+a system that expects certain attributes can use them to apply rendering. 
+
+		[inline: bold,
+			markup: *,
+			tag: b
+		]
+
+		[inline: code,
+			markup: `,
+			tag: code
+		]
+
+		[inline: emphasis,
+			markup: _,
+			tag: em
+		]
