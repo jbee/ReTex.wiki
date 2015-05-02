@@ -2,6 +2,7 @@ This example describes how a book could be split up in several documents.
 
 This version uses `+` to mark the _it_ pair and `-` to mark other pairs (in contrast to plain text).
 `~` is the self reference (or outer pair reference).
+A value ends at the next recognized _key_ of form `[-+][a-z ]+:`
 
 ```
 [
