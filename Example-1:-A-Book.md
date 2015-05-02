@@ -1,8 +1,10 @@
 This example describes how a book could be split up in several documents.
 
-This version uses `+` to mark the _it_ pair and `-` to mark other pairs (in contrast to plain text).
-`~` is the self reference (or outer pair reference).
-A value ends at the next recognized _key_ of form `[-+][a-z ]+:`
+This version uses 
+- `+` to mark the _it_ pair and `-` to mark other pairs (in contrast to plain text).
+- `~` is the self reference (or outer pair reference).
+- a value ends at the next recognized _key_ of form `[-+][a-z ]+:`
+- `"` quotes for values that should have leading or tailing white-space or include text that would otherwise be misinterpreted as pairs. To quote in quotes multi-quotes as `""` or `"""` are used.
 
 ```
 [
