@@ -119,3 +119,17 @@ doc: [
 - _value_ means it is just one thing and decomposing it into something else is going down a layer of abstraction
 
 The `author` tag is interesting as it requires to state that it is _about it_ but also that an `author` _is a_ person, is similar to a writer and so forth. 
+
+another idea would be to derive by defining a instance of `it`, `about` and so forth like we do with the `book`.
+
+```
+it: [
+  key: book
+  
+]
+
+about: [
+  key: author
+  rel: [ book, writing ]
+]
+```
