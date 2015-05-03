@@ -77,41 +77,26 @@ The hallway smelt of boiled cabbage and old rag mats. At one end of it a coloure
 How are the pairs for books defined itself?
 
 ```
-doc: [
-  a: book
+it: [
+  term: book
   has: title
   has: author
   has: ISBN
-  consists: [ part | chapter ]
+  consists: { part, chapter }
 ]
 
-doc: [
-  a: chapter
+it: [
+  term: chapter
   has: title
-  consists: [ section | paragraph ]
+  consists: { section, paragraph }
   default: paragraph
 ]
 
-doc: [ it: a resembles: it ]
-doc: [ a: has resembles: about cardinality: 1 ]
-doc: [ a: name resembles: about cardinality: 1 consists: text ]
-doc: [ a: title resembles: name ]
-doc: [ a: text resembles: value consists: character ]
-doc: [ a: character resembles: value consists: {letter digit mark} ]
-doc: [ a: inc resembles: about consists: number semantics: increment ]
-doc: [ a: no resembles: inc ]
-doc: [ a: letter resembles: value consists: /a-zA-Z/ ]
-doc: [ a: number resembles: value consists: digit ]
-doc: [ a: digit resembles: value consists: /0-9/ ]
-doc: [ a: mark resembles: value consists: /.:;,!?()#'~\"§&%+-/ ]
-
-doc: [ 
-  it: doc 
-  rel: resembles
-  rel: consists
-  about: semantics
-  about: cardinality
-]
+about: [ term: has ]
+about: [ term: no semantic: $increment ]
+about: [ term: title semantic: $name ]
+about: [ term: default semantic: $default-key ]
+relation: [ term: consists semantic: $components ]
 ```
 
 - there are four basic types: `it`, `about`, `rel` and `value`
@@ -119,17 +104,3 @@ doc: [
 - _value_ means it is just one thing and decomposing it into something else is going down a layer of abstraction
 
 The `author` tag is interesting as it requires to state that it is _about it_ but also that an `author` _is a_ person, is similar to a writer and so forth. 
-
-another idea would be to derive by defining a instance of `it`, `about` and so forth like we do with the `book`.
-
-```
-it: [
-  key: book
-  
-]
-
-about: [
-  key: author
-  rel: [ book, writing ]
-]
-```
