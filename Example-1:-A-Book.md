@@ -9,7 +9,12 @@ This version uses
 book: [
   title: Nineteen Eighty-Four
   author: George Orwell
-  original language: English
+  language: English
+  genre: [ negative utopian, dystopian, fiction ]
+  tone: dark
+  tone: frustrated
+  tone: pessimistic
+  source: http://www.sparknotes.com/lit/1984/facts.html
 
   part: [book: ~ no: > ]
 ]
