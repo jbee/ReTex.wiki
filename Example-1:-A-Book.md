@@ -7,12 +7,12 @@ This version uses
 - `"` quotes for values that should have leading or tailing white-space or include text that would otherwise be misinterpreted as pairs. To quote in quotes multi-quotes as `""` or `"""` are used.
 
 ```
-[
-  +book: Nineteen Eighty-Four
-  -author: George Orwell
-  -original language: English
+book: [
+  title: Nineteen Eighty-Four
+  author: George Orwell
+  original language: English
 
-  -part: [-book: ~ -no: > ]
+  part: [book: ~ no: > ]
 ]
 ```
 
