@@ -92,7 +92,7 @@ it: [
   default: paragraph
 ]
 
-about: [ term: has ]
+about: [ term: has semantic: $existential ]
 about: [ term: no semantic: $counter ]
 about: [ term: title semantic: $name ]
 about: [ term: default semantic: $implicit ]
