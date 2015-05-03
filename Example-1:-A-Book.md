@@ -99,4 +99,12 @@ tag: [ a: letter resembles: value consists: /a-zA-Z/ ]
 tag: [ a: number resembles: value consists: digit ]
 tag: [ a: digit resembles: value consists: /0-9/ ]
 tag: [ a: mark resembles: value consists: /.:;,!?()#'~\"§&%+-/ ]
+
+tag: [ 
+  it: tag 
+  rel: resembles
+  rel: consists
+  about: semantics
+  about: cardinality
+]
 ```
