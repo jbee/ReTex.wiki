@@ -108,3 +108,7 @@ tag: [
   about: cardinality
 ]
 ```
+
+- there are four basic types: `it`, `about`, `rel` and `value`
+- there are two basic relations: `resembles` (_based on_) and `consists` (_has parts_)
+- _value_ means it is just one thing and decomposing it into something else is going down a layer of abstraction
