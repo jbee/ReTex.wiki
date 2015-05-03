@@ -104,6 +104,6 @@ relation: [ term: consists semantic: $part ]
 - `it` describes a new document
 - `about` is a meta data attached to a document that refers to other documents (the value is a document) For example `about: [term: year]` used as `year: 1984` refers to a document `year: [ term: 1984]`.
 
-This is confusing: a `year` is _about_ but on the other head we could create a document of type `year` as well with the specific instance `1984`. This makes it appear somewhat arbitrary that some things are `it` and others are `about`.
+This is confusing: a `year` is _about_ but on the other head we could create a document of type `year` as well with the specific instance `1984`. This makes it appear somewhat arbitrary that some things are `it` and others are `about`. But this is still about text documents! A book is a type of document, as a wiki page would be, an article, a note, a bookmark in a collection, a report and so forth. So _it_ is specific to text documents! _It_ refers to documents and their parts.
 
 The `author` tag is interesting as it requires to state that it is _about it_ but also that an `author` _is a_ person, is similar to a writer and so forth. 
