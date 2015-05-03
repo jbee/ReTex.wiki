@@ -77,7 +77,7 @@ The hallway smelt of boiled cabbage and old rag mats. At one end of it a coloure
 How are the pairs for books defined itself?
 
 ```
-tag: [
+doc: [
   a: book
   has: title
   has: author
@@ -85,28 +85,28 @@ tag: [
   consists: [ part | chapter ]
 ]
 
-tag: [
+doc: [
   a: chapter
   has: title
   consists: [ section | paragraph ]
   default: paragraph
 ]
 
-tag: [ it: a resembles: it ]
-tag: [ a: has resembles: about cardinality: 1 ]
-tag: [ a: name resembles: about cardinality: 1 consists: text ]
-tag: [ a: title resembles: name ]
-tag: [ a: text resembles: value consists: character ]
-tag: [ a: character resembles: value consists: {letter digit mark} ]
-tag: [ a: inc resembles: about consists: number semantics: increment ]
-tag: [ a: no resembles: inc ]
-tag: [ a: letter resembles: value consists: /a-zA-Z/ ]
-tag: [ a: number resembles: value consists: digit ]
-tag: [ a: digit resembles: value consists: /0-9/ ]
-tag: [ a: mark resembles: value consists: /.:;,!?()#'~\"§&%+-/ ]
+doc: [ it: a resembles: it ]
+doc: [ a: has resembles: about cardinality: 1 ]
+doc: [ a: name resembles: about cardinality: 1 consists: text ]
+doc: [ a: title resembles: name ]
+doc: [ a: text resembles: value consists: character ]
+doc: [ a: character resembles: value consists: {letter digit mark} ]
+doc: [ a: inc resembles: about consists: number semantics: increment ]
+doc: [ a: no resembles: inc ]
+doc: [ a: letter resembles: value consists: /a-zA-Z/ ]
+doc: [ a: number resembles: value consists: digit ]
+doc: [ a: digit resembles: value consists: /0-9/ ]
+doc: [ a: mark resembles: value consists: /.:;,!?()#'~\"§&%+-/ ]
 
-tag: [ 
-  it: tag 
+doc: [ 
+  it: doc 
   rel: resembles
   rel: consists
   about: semantics
