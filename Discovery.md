@@ -158,6 +158,22 @@ The main problem is to keep transformation flexible although they are descriptiv
 That means there must be a fix set of supported transformation that can be applied.
 What and how they are applied is described within the include-term.
 
+### Special Keys
+Special keys are pairs with a special semantic that is known to the system.
+Examples are `unique` or `inc`. These are _transfered_ to other keys by them extending the system defined key with the special semantic. 
+
+There could also be a `default` base key that is _inferred_ when no key is specified but a value is slitted in multiple blocks by a empty line. For example to have multiple `paragraph`s in a `section` or `chapter` one just writes the text...
+(although this is a bit different as the _default_ is more an assigned pair in the definition of the key)
+
+```
+chapter: [
+  title: Chapter 1
+
+  This is the first paragraph
+
+  This is the second. We do not write keys in front of them but as they are divided from the beginning of another value it is interpreted as being a new value without a key specified what than assumes the default key of the type of pair specified, here `chapter`. So the definition of a `chapter` states that `paragraph` is the `default` and that is why it is added.
+]
+```
 ### Lists
 A include from a query has to point out how the result should be presented in
 terms of a concept. However as a default ordered searches use enumerated 
