@@ -101,5 +101,7 @@ relation: [ term: consists semantic: $part ]
 
 - there are three basic types: `it`, `about` and `relation`
 - there are two basic descriptors: `term` (the name of the defined thing), `semantic` (to a one of a fix set of supported semantics to a term or thing)
+- `it` describes a new document
+- `about` is a meta data attached to a document that refers to other documents (the value is a document) For example `about: [term: year]` used as `year: 1984` refers to a document `year: [ term: 1984]`.
 
 The `author` tag is interesting as it requires to state that it is _about it_ but also that an `author` _is a_ person, is similar to a writer and so forth. 
