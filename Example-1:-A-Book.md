@@ -1,7 +1,7 @@
 This example describes how a book could be split up in several documents.
 
 This version uses 
-- `~` is the self reference (or more correct root reference).
+- `~` is the self reference (or more correct the innermost parent - that is context - value for the same key).
 - a value ends at the next recognized _key_ of form `[a-z ]+:`
 - `"` quotes for values that should have leading or tailing white-space or include text that would otherwise be misinterpreted as pairs. To quote in quotes multi-quotes as `""` or `"""` are used.
 
@@ -20,17 +20,17 @@ book: [
 - A order list of content is included where _it_ is the `part` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
 
 ```
-book: [
-  title: Nineteen Eighty-Four
-  part: Part One
+part: [
+  book: Nineteen Eighty-Four
+  title: Part One
   no: 1
 
-  chapter: [book: ~ no: > ]
+  chapter: [book: ~ part: ~ ]
 ]
 ```
 - A order list of content is included where _it_ is the `chapter` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
 
-Alternatively the parts might be described _inline_ within the book.
+Alternatively the parts might be described _embedded_ within the book.
 
 ```
 book: [
@@ -59,8 +59,11 @@ chapter: [
   title: Chapter 1
   no: 1
   paragraph: 
+
 It was a bright cold day in April, and the clocks were striking thirteen. Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, slipped quickly through the glass doors of Victory Mansions, though not quickly enough to prevent a swirl of gritty dust from entering along with him.
+  
   paragraph:
+
 The hallway smelt of boiled cabbage and old rag mats. At one end of it a coloured poster, too large for indoor display, had been tacked to the wall. It depicted simply an enormous face, more than a metre wide: the face of a man of about forty-five, with a heavy black moustache and ruggedly handsome features. Winston made for the stairs. It was no use trying the lift. Even at the best of times it was seldom working, and at present the electric current was cut off during daylight hours. It was part of the economy drive in preparation for Hate Week. The flat was seven flights up, and Winston, who was thirty-nine and had a varicose ulcer above his right ankle, went slowly, resting several times on the way. On each landing, opposite the lift-shaft, the poster with the enormous face gazed from the wall. It was one of those pictures which are so contrived that the eyes follow you about when you move. BIG BROTHER IS WATCHING YOU, the caption beneath it ran.
   ...
 ]
