@@ -1,4 +1,4 @@
 #### We only begin to understand how little we know about the nature of reality
-Everything that we state reflects our beliefs. But we do not and cannot know or are incapable of understanding the nature of reality. Our abstractions are improper ones. That is to say: I now know that we do not know anything. Therefore the models for text documents we do create cannot be imperative. An instance of a document must have the freedom to be divergent from its model. 
+Everything that we state reflects our beliefs. But we do not and cannot know or are incapable of understanding the nature of reality. Our abstractions are improper ones. That is to say: I now know that we do not know anything (but we might have a quite good perspective). Therefore the models for text documents we do create cannot be imperative. An instance of a document must have the freedom to be divergent from its model. 
 
 For the same reason we do not state any expectations on the cardinality of things. If something occurs once or many times is what the data in form of many document instances will show but it cannot be known a priori or should not be forced onto the data.
