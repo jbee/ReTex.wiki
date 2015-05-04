@@ -77,33 +77,41 @@ The hallway smelt of boiled cabbage and old rag mats. At one end of it a coloure
 How are the pairs for books defined itself?
 
 ```
-it: [
-  term: book
+text: [
+  type: book
   has: title
   has: author
   has: ISBN
   consists: { part, chapter }
 ]
 
-it: [
-  term: chapter
+text: [
+  type: chapter
   has: title
   consists: { section, paragraph }
   default: paragraph
 ]
 
-it: [ term: title semantic: $name ]
-about: [ term: has semantic: $existential ]
-about: [ term: no semantic: $counter ]
-about: [ term: default semantic: $implicit ]
-relation: [ term: consists semantic: $part ]
+con-text: [ type: author ]
+con-text: [ type: title semantic: $name ]
+con-text: [ type: has semantic: $existential ]
+con-text: [ type: no semantic: $counter ]
+con-text: [ type: default semantic: $implicit ]
+con-text: [ type: consists semantic: $part ]
 ```
 
-- there are three basic types: `it`, `about` and `relation`
-- there are two basic descriptors: `term` (the name of the defined thing), `semantic` (to a one of a fix set of supported semantics to a term or thing)
-- `it` describes a new document
-- `about` is a meta data attached to a document that refers to other documents (the value is a document) For example `about: [term: year]` used as `year: 1984` refers to a document `year: [ term: 1984]`.
+It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`con-text`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but `wiki`; for example
 
-This is confusing: a `year` is _about_ but on the other head we could create a document of type `year` as well with the specific instance `1984`. This makes it appear somewhat arbitrary that some things are `it` and others are `about`. But this is still about text documents! A book is a type of document, as a wiki page would be, an article, a note, a bookmark in a collection, a report or a ticket system and so forth. So _it_ is specific to text documents! _It_ refers to documents and their parts. The main advantage of this system is that all systems we invent by describing them on the basis of _it_, _about it_ and _relations to it_ are composable - that means usable within one another.
+```
+text : [ type: wiki default: paragraph ]
+type : [ type: page ]
 
-The `author` tag is interesting as it requires to state that it is _about it_ but also that an `author` _is a_ person, is similar to a writer and so forth. 
+wiki: [ 
+  page: Author 
+
+  An author is...
+]
+```
+- `wiki` is derived from `text`
+- `page` is derived from `type`, what is a `con-text` element. 
+- a `wiki` `page` on the term `Author` is described...
