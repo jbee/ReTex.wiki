@@ -115,3 +115,10 @@ wiki: [
 - `wiki` is derived from `text`
 - `page` is derived from `type`, what is a `con-text` element. 
 - a `wiki` `page` on the term `Author` is described...
+
+Questions that should be answered by the con-text are:
+- is a unit of text a whole or a part of a whole?
+- what wholes do we belief a particular part belongs to?
+- what parts do we belief a part of a whole?
+
+To some degree we do not have to state if we mean that something is a part when describing a type of text as all other types we refer to that are also text (not con-text) must be einther parts or wholes. It is just not clear from which angle we look. It would though be clear if it is clear if a whole or a part is defined. Altough a part meight itself have parts and references to wholes.
