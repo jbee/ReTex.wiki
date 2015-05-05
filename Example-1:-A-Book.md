@@ -102,21 +102,7 @@ con-text: [ type: heading semantic: descriptor ]
 con-text: [ type: no semantic: counter ]
 ```
 
-It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`con-text`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but `wiki`; for example
-
-```
-text : [ type: wiki default: paragraph ]
-type : [ type: page ]
-
-wiki: [ 
-  page: Author 
-
-  An author is...
-]
-```
-- `wiki` is derived from `text`
-- `page` is derived from `type`, what is a `con-text` element. 
-- a `wiki` `page` on the term `Author` is described...
+It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`con-text`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but [[wiki|Example-2:-A-Wiki]];
 
 Questions that should be answered by the con-text are:
 - is a unit of text a whole or a part of a whole?
