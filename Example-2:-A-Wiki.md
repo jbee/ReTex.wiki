@@ -25,5 +25,19 @@ wiki: [
   ]
 ]
 ```
-This shows that the current syntax nests. This is not very usable for larger text documents. It should more behave like a markup!
 - a `wiki` `page` on the term `Author` is described...
+
+This shows that the current syntax nests. This is not very usable for larger text documents. It should more behave like a markup! A better attempt...
+
+```
+\wiki 
+\page Author
+
+An author is...
+
+\section (List of Authors by Name):
+
+\subsection (A)
+\table [ occupation: author page: /A*/ ]
+
+```
