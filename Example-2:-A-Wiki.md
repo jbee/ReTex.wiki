@@ -4,7 +4,7 @@ text : [
   enfolds: { section, subsection, paragraph, table }
   default: paragraph 
 ]
-type : [ type: page ]
+title : [ type: page ]
 ```
 - `wiki` is derived from `text`
 - `page` is derived from `type`, what is a `con-text` element. 
