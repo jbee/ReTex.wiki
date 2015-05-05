@@ -20,7 +20,7 @@ wiki: [
     heading: List of Authors by Name
     subsection: [
       heading: A
-      table: [type: ~ occupation: author name: A*]
+      table: [occupation: author page: /A*/]
     ]
   ]
 ]
