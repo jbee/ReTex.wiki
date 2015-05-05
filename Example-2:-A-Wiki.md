@@ -47,3 +47,4 @@ The first paragraph within the subsection.
 The above table is also within the subsection.
 ```
 - the syntax does not have independent structural information. Instead it does relay on the definitions of the used building blocks that tell what occurs `within` something else. Optionally it could be allowed to let `:` at the end of the line (of a new block) indicate a level down. All blocks are by default assumed to stay on the same level unless there is better knowledge.
+- the second speciality of the syntax is that parameters to a block are specified within square brackets, there could be a default. So `[A]` is expanded to `[\heading A]` as `\heading` would be the default here.
