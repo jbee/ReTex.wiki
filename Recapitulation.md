@@ -15,6 +15,6 @@ There are (so far) a dozen existing `semantic`s
 - `id` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
-- `counter` 
+- `counter` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
  
 The syntax uses backslash `\` to indicate the usage of an element, as for example `\text`.
