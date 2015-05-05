@@ -16,5 +16,13 @@ There are (so far) a dozen existing `semantic`s
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
 - `counter` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
- 
+
+
+This can be simplified by just having one root `element` and derive the three basic elements using semantics.
+
+```
+\element[\type text \semantic text]
+```
+
+
 The syntax uses backslash `\` to indicate the usage of an element, as for example `\text`.
