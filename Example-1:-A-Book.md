@@ -26,7 +26,7 @@ book: [
 part: [
   book: Nineteen Eighty-Four
   title: Part One
-  no: 1
+  no: #1
 
   chapter: [book: ~ part: ~ ]
 ]
