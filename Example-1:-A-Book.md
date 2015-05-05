@@ -11,10 +11,10 @@ This version uses
   \author George Orwell
   \language English
   \genre negative utopian, dystopian, fiction 
-  \tone: dark, frustrated, pessimistic
-  \source: "http://www.sparknotes.com/lit/1984/facts.html"
+  \tone dark, frustrated, pessimistic
+  \source "http://www.sparknotes.com/lit/1984/facts.html"
 ]
-\part: [\book: ~ \no: > ]
+\part=[\book: ~ \no: > ]
 ```
 
 - The `book` is attributed with a `author` and `original language` reference.
@@ -27,7 +27,7 @@ This version uses
   \book Nineteen Eighty-Four
 ]
 \heading Part One
-\chapter [\book ~ \part ~ ]
+\chapter=[\book ~ \part ~ ]
 ```
 - A order list of content is included where _it_ is the `chapter` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
 
@@ -40,10 +40,10 @@ Alternatively the parts might be described _embedded_ within the book.
   \language English
 ]
 \part[Part One]
-\chapter[\book: ~ \part: ~]
+\chapter=[\book: ~ \part: ~]
 
 \part[Part Two]
-\chapter[book\ ~ \part: ~]
+\chapter=[book\ ~ \part: ~]
 ```
 - `part`s are declared as embedded declarations. They do not define a `no` pair. This is auto-incremented by `part`s occurring in the parent declaration. That `no` is a special auto-incrementing pair is done by deriving it from a `inc` _master_ pair.
 - the `chapter`s of a part are those with same `book` and `part`. How `book` and `part` are identified is also derived from the pairs. A pair can extend `unique` to indicate that it is known to be a unique (globally unambiguous) value. If such pair does not exits a `name` extending pair is use such as `title` is. These must not be unique but are expected to in context. What context here just means that e.g. a `chapter` refers to the title by the attribute `book` and `title` is the name of a `book` (not a `car` or such). So if two books have that title we get a clash.
