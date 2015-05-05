@@ -59,10 +59,10 @@ book: [
 
 ```
 chapter: [
+  no: #1
+  heading: Chapter 1
   book: Nineteen Eighty-Four
-  part.no: 1 
-  title: Chapter 1
-  no: 1
+  part: #1 
   paragraph: 
 
 It was a bright cold day in April, and the clocks were striking thirteen. Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, slipped quickly through the glass doors of Victory Mansions, though not quickly enough to prevent a swirl of gritty dust from entering along with him.
@@ -74,30 +74,34 @@ The hallway smelt of boiled cabbage and old rag mats. At one end of it a coloure
 ]
 ```
 
-How are the pairs for books defined itself?
+How are the pairs for books defined itself? Here we do encode what we belief is common about the type of document.
 
 ```
 text: [
   type: book
+  enfolds: { part, chapter }
   has: title
   has: author
   has: ISBN
-  consists: { part, chapter }
 ]
 
 text: [
   type: chapter
-  has: title
-  consists: { section, paragraph }
+  within: { book, part }
+  enfolds: { section, paragraph }
   default: paragraph
+  has: heading
 ]
 
-con-text: [ type: author ]
-con-text: [ type: title semantic: $name ]
-con-text: [ type: has semantic: $existential ]
-con-text: [ type: no semantic: $counter ]
-con-text: [ type: default semantic: $implicit ]
-con-text: [ type: consists semantic: $part ]
+body : [ type: within semantic: parent ]
+body : [ type: enfolds semantic: child ]
+con-text: [ type: has ]
+con-text: [ type: default semantic: implicit ]
+
+con-text: [ type: author semantic: name ]
+con-text: [ type: title semantic: name ]
+con-text: [ type: heading semantic: descriptor ]
+con-text: [ type: no semantic: counter ]
 ```
 
 It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`con-text`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but `wiki`; for example
