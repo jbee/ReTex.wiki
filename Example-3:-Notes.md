@@ -14,14 +14,14 @@
 
 Usage:
 ```
-\remark[X]: Is this really useful?
+\remark[X] Is this really useful?
 
-\remark[Y]: 
+\remark[Y] 
 This now has multiple paragraphs. This is the first one.
 
 And the second one.
 
-\section: allow to use {inline to mark a text section to comment on}^1 within a longer paragraph.
+\section allow to use {inline to mark a text section to comment on}^1 within a longer paragraph.
 
-\remark[JB]^1: here is the note to the marked section...
+\remark[JB]^1 here is the note to the marked section...
 ```
