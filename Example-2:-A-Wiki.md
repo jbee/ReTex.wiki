@@ -1,6 +1,5 @@
 ```
-\wiki 
-\page[Author]
+\wiki[Author] 
 An author is...
 
 \section[List of Authors by Name]
@@ -25,7 +24,7 @@ Again how would the wiki itself be defined?
   \type wiki
   \enfolds [section subsection paragraph table]
   \default paragraph
+  \expect heading
 ]
-\heading[\type page]
 ```
 - this appears quite similar but without usage of `:`. The `[]` are used for parameters and as the declarations is a pure parametric description the appearance is quite similar. The set for `\enfolds` does not have to use `{}` as the set semantic is attached to the key not the value. The words are simply passed as parameters.
