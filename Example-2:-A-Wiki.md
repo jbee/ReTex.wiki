@@ -10,7 +10,7 @@ Here is the second one.
 \subsection[A]
 The first paragraph within the subsection.
 
-\table=[\occupation author \page /A*/]
+\table=[\occupation author \page A*]
 
 The above table is also within the subsection.
 ```
