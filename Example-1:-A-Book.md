@@ -25,7 +25,7 @@ book: [
 ```
 part: [
   book: Nineteen Eighty-Four
-  title: Part One
+  heading: Part One
   no: #1
 
   chapter: [book: ~ part: ~ ]
@@ -39,14 +39,14 @@ Alternatively the parts might be described _embedded_ within the book.
 book: [
   title: Nineteen Eighty-Four
   author: George Orwell
-  original language: English
+  language: English
 
   part: [
-    title: Part One
+    heading: Part One
     chapter: [book: ~ part: ~]
   ]
   part: [
-    title: Part Two
+    heading: Part Two
     chapter: [book: ~ part: ~]
   ]
   ...
@@ -123,4 +123,4 @@ Questions that should be answered by the con-text are:
 - what wholes do we belief a particular part belongs to?
 - what parts do we belief a part of a whole?
 
-To some degree we do not have to state if we mean that something is a part when describing a type of text as all other types we refer to that are also text (not con-text) must be einther parts or wholes. It is just not clear from which angle we look. It would though be clear if it is clear if a whole or a part is defined. Altough a part meight itself have parts and references to wholes.
+To some degree we do not have to state if we mean that something is a part when describing a type of text as all other types we refer to that are also text (not con-text) must be either parts or wholes. It is just not clear from which angle we look. It would though be clear if it is clear if a whole or a part is defined. Although a part might itself have parts and references to wholes.
