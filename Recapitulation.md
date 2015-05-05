@@ -4,7 +4,17 @@ There are 3 existing sorts of elements:
 - `structure` describes informal assumptions about the structural property that are also attached to `text` blocks.
 
 There are 2 existing `con-text`s:
-- `type` that gives a identity to newly derives elements
-- `semantic` that attaches one of the predefined semantics or behaviours to a newly derives element
+- `type` gives a identity to newly derived elements
+- `semantic` attaches one or more predefined semantics/behaviours to a newly derived element
 
+There are (so far) a dozen existing `semantic`s
+- `parents` the values refer to potential element types the declared text element might occur within (only meaningful in `structure` elements)
+- `children` the values refer to potential element types knows to occur as children of the declared text element (only meaningful in `structure` elements)
+- `implicit` refers to the element type used when a value is given without type
+- `begin` refers to the element type used for first parameter when no type is specified
+- `id` a globally unique value used to refer to the element of text it belongs to
+- `name` a not necessarily unique value used to refer to the element of text named
+- `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
+- `counter` 
+ 
 The syntax uses backslash `\` to indicate the usage of an element, as for example `\text`.
