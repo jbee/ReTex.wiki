@@ -20,7 +20,7 @@ wiki: [
     heading: List of Authors by Name
     subsection: [
       heading: A
-      table: [text: wiki occupation: author name: A*]
+      table: [type: wiki occupation: author name: A*]
     ]
   ]
 ]
