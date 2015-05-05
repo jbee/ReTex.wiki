@@ -91,8 +91,8 @@ text: [
   has: heading
 ]
 
-structure : [ type: within semantic: parent ]
-structure : [ type: enfolds semantic: child ]
+structure : [ type: within semantic: parents ]
+structure : [ type: enfolds semantic: children ]
 con-text: [ type: has ]
 con-text: [ type: default semantic: implicit ]
 
