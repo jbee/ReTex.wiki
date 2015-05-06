@@ -2,7 +2,7 @@ There are 3 existing sorts of elements:
 - `text`: describes textual content that might be a whole (document) or a part within some
 - `meta`: describes non-contentual _meta data_ in form of key value pairs that are attached to `text` blocks.
 
-There are 2 existing `con-text`s:
+There are 2 existing `meta`s:
 - `type` gives a identity to newly derived elements
 - `semantic` attaches one or more predefined semantics/behaviours to a newly derived element
 
