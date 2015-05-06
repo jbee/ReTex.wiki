@@ -1,6 +1,6 @@
 There are 3 existing sorts of elements:
 - `text`: describes textual content that might be a whole (document) or a part within some
-- `con-text`: describes non-contentual _meta data_ in form of key value pairs that are attached to `text` blocks.
+- `meta`: describes non-contentual _meta data_ in form of key value pairs that are attached to `text` blocks.
 
 There are 2 existing `con-text`s:
 - `type` gives a identity to newly derived elements
@@ -21,13 +21,13 @@ Conceptually this can be simplified by just having one root `element` and derive
 
 ```
 \element[\type text \semantic text \begin type]
-\element[\type con-text \semantic con-text \begin type]
+\element[\type meta \semantic meta \begin type]
 ```
 To keep the distinction as fundamental basis appears to be clearer. However, `text` and `con-text` should be assumed they would be declared as given above. As such they both `begin` with `type` so a new text element type can be given as:
 
 ```
 \text[bookmark \has tag]
-\con-text[tag]
+\meta[tag]
 ``` 
 
 The syntax uses backslash `\` to indicate the usage of an element, as for example `\text`.
