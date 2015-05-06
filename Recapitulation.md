@@ -9,8 +9,8 @@ There are 2 existing `meta`s:
 There are (so far) a dozen existing `semantic`s
 - `parents` the values refer to potential element types the declared text element might occur within
 - `children` the values refer to potential element types knows to occur as children of the declared text element
-- `implicit` refers to the element type used when a value is given without type
-- `begin` refers to the element type used for first parameter when no type is specified
+- `default` refers to the element type used when a value is given without type
+- `implicit` refers to the element type used for first parameter when no type is specified
 - `id` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
