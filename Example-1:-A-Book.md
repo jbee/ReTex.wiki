@@ -14,7 +14,7 @@ This version uses
   \tone dark, frustrated, pessimistic
   \source "http://www.sparknotes.com/lit/1984/facts.html"
 ]
-\part=[\book: ~ \no: > ]
+\part?[\book: ~ \no: > ]
 ```
 
 - The `book` is attributed with a `author` and `original language` reference.
@@ -27,7 +27,7 @@ This version uses
   \book Nineteen Eighty-Four
 ]
 \heading Part One
-\chapter=[\book ~ \part ~ ]
+\chapter?[\book ~ \part ~ ]
 ```
 - A order list of content is included where _it_ is the `chapter` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
 
@@ -40,10 +40,10 @@ Alternatively the parts might be described _embedded_ within the book.
   \language English
 ]
 \part[Part One]
-\chapter=[\book: ~ \part: ~]
+\chapter?[\book: ~ \part: ~]
 
 \part[Part Two]
-\chapter=[book\ ~ \part: ~]
+\chapter?[book\ ~ \part: ~]
 ```
 - `part`s are declared as embedded declarations. They do not define a `no` pair. This is auto-incremented by `part`s occurring in the parent declaration. That `no` is a special auto-incrementing pair is done by deriving it from a `inc` _master_ pair.
 - the `chapter`s of a part are those with same `book` and `part`. How `book` and `part` are identified is also derived from the pairs. A pair can extend `unique` to indicate that it is known to be a unique (globally unambiguous) value. If such pair does not exits a `name` extending pair is use such as `title` is. These must not be unique but are expected to in context. What context here just means that e.g. a `chapter` refers to the title by the attribute `book` and `title` is the name of a `book` (not a `car` or such). So if two books have that title we get a clash.
@@ -79,23 +79,16 @@ How are the pairs for books defined itself? Here we do encode what we belief is 
   \has     heading
 ]
 
-\meta[within   \task parents ]
-\meta[enfolds  \task children ]
-\meta[has      \task about]
-\meta[default  \task default]
-\meta[implicit \task implicit]
+\meta[within   \kind within]
+\meta[enfolds  \kind enfolds]
+\meta[has      \kind about]
+\meta[default  \kind default]
+\meta[implicit \kind implicit]
 
-\meta[author   \task name ]
-\meta[title    \task name ]
-\meta[heading  \task descriptor ]
-\meta[no       \task counter ]
+\meta[author   \kind name ]
+\meta[title    \kind name ]
+\meta[heading  \kind descriptor ]
+\meta[no       \kind counter ]
 ```
 
 It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`meta`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but [[wiki|Example-2:-A-Wiki]];
-
-Questions that should be answered by the con-text are:
-- is a unit of text a whole or a part of a whole?
-- what wholes do we belief a particular part belongs to?
-- what parts do we belief a part of a whole?
-
-To some degree we do not have to state if we mean that something is a part when describing a type of text as all other types we refer to that are also text (not con-text) must be either parts or wholes. It is just not clear from which angle we look. It would though be clear if it is clear if a whole or a part is defined. Although a part might itself have parts and references to wholes.
