@@ -72,22 +72,23 @@ How are the pairs for books defined itself? Here we do encode what we belief is 
 ]
 
 \text[
-  \type chapter
-  \within book, part
+  \type    chapter
+  \within  book, part
   \enfolds section, paragraph
   \default paragraph
-  \has heading
+  \has     heading
 ]
 
-\meta[within \semantic parents ]
-\meta[enfolds \semantic children ]
-\meta[has \semantic about]
-\meta[default \semantic implicit ]
+\meta[within   \task parents ]
+\meta[enfolds  \task children ]
+\meta[has      \task about]
+\meta[default  \task default]
+\meta[implicit \task implicit]
 
-\meta[author \semantic name ]
-\meta[title \semantic name ]
-\meta[heading \semantic descriptor ]
-\meta[no \semantic counter ]
+\meta[author   \task name ]
+\meta[title    \task name ]
+\meta[heading  \task descriptor ]
+\meta[no       \task counter ]
 ```
 
 It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`meta`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but [[wiki|Example-2:-A-Wiki]];
