@@ -5,8 +5,8 @@
   \default paragraph
 ]
 
-\note[\type remark \default by]
-\note[\type footnote \default no]
+\note[\type remark \implicit by]
+\note[\type footnote \implicit no]
 
 \meta[by]
 \meta[no]
@@ -14,6 +14,8 @@
 
 Usage:
 ```
+\footnote[^1] Text below
+
 \remark[X] Is this really useful?
 
 \remark[Y] 
