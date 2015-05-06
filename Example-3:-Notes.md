@@ -8,8 +8,8 @@
 \note[\type remark \default by]
 \note[\type footnote \default no]
 
-\con-text[\type by]
-\con-text[\type no]
+\meta[by]
+\meta[no]
 ```
 
 Usage:
