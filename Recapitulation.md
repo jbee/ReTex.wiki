@@ -6,16 +6,17 @@ There are two existing `meta`s:
 - `type` gives a identity to newly derived elements
 - `kind` attaches one or more predefined semantics/behaviours to a newly derived `meta`
 
-There are (so far) several existing `kind`s
+There are (so far) several existing `kind`s:
 - `within` types of potential text elements at a higher level
 - `encloses` types of potential text elements at a lower level (nested elements)
 - `default` type of the text element used when nested plain text is given without type
 - `implicit` type of element for first parameter when no type is specified
+- `counter` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
+
+The following three `kind`s are alternatives for labelling `meta`s:
 - `unique` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
-- `counter` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
-
 
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
