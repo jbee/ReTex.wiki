@@ -7,8 +7,8 @@ There are 2 existing `meta`s:
 - `kind` attaches one or more predefined semantics/behaviours to a newly derived `meta`
 
 There are (so far) a dozen existing `kind`s
-- `above` types of potential text elements at a higher level
-- `below` types of potential text elements at a lower level (nested elements)
+- `within` types of potential text elements at a higher level
+- `encloses` types of potential text elements at a lower level (nested elements)
 - `default` type of the text element used when nested plain text is given without type
 - `implicit` type of element for first parameter when no type is specified
 - `id` a globally unique value used to refer to the element of text it belongs to
