@@ -4,12 +4,12 @@ There are 3 existing sorts of elements:
 
 There are 2 existing `meta`s:
 - `type` gives a identity to newly derived elements
-- `task` attaches one or more predefined semantics/behaviours to a newly derived element
+- `kind` attaches one or more predefined semantics/behaviours to a newly derived `meta`
 
-There are (so far) a dozen existing `task`s
-- `container` the values refer to potential element types the declared text element might be nested within
-- `sub` the values refer to potential element types that might be nested within the declared text element
-- `default` refers to the element type used when a value is given without type
+There are (so far) a dozen existing `kind`s
+- `above` types of potential text elements at a higher level
+- `below` types of potential text elements at a lower level (nested elements)
+- `default` refers to the text element type used when a value is given without type
 - `implicit` refers to the element type used for first parameter when no type is specified
 - `id` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
