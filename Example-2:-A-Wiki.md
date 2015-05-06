@@ -22,9 +22,9 @@ Again how would the wiki itself be defined?
 ```
 \text[
   \type wiki
-  \enfolds [section subsection paragraph table]
+  \implicit heading
   \default paragraph
-  \expect heading
+  \enfolds [section subsection paragraph table]
 ]
 ```
 - this appears quite similar but without usage of `:`. The `[]` are used for parameters and as the declarations is a pure parametric description the appearance is quite similar. The set for `\enfolds` does not have to use `{}` as the set semantic is attached to the key not the value. The words are simply passed as parameters.
