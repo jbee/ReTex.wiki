@@ -31,4 +31,12 @@ To keep the distinction as fundamental basis appears to be clearer. However, `te
 \meta[tag]
 ``` 
 
-The syntax uses backslash `\` to indicate the usage of an element, as for example `\text`.
+- The syntax uses backslash `\` to indicate the usage of an element, as for example `\text`.
+- Values can be quoted to avoid misinterpretation with single `"`, double `""` or triple quotes `"""`.
+- `~` refers to the value of the closest enclosing element of same type
+- `?` after the text element indicates that the `[...]` describe a query (is not setting metas)
+- `#` starts values meant as numeric number instead of text
+- `^n` pushes/pulls a text section (start/end mark) value to or from a register `n`
+- `>` sorts ascending (in query)
+- `<` sorts descending (in query)
+- `{` `}` encloses inline text section that should be pushed to a register so they can be referred to
