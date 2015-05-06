@@ -37,13 +37,18 @@ This can be continued to build trees of types
 ```
 That would be used like so
 ```
-\book
+\book[\author Dr. No]
 \index[Table of Contents]
 \preface[Preface]
 \appendix[Appendix A]
 \appendix[Appendix B]
 ```
 
+A link in a wiki would be embedded as follows
+```
+\wiki
+A cat is an \link[animal] that...
+```
 
 
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
