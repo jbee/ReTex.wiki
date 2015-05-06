@@ -4,9 +4,9 @@ There are 3 existing sorts of elements:
 
 There are 2 existing `meta`s:
 - `type` gives a identity to newly derived elements
-- `semantic` attaches one or more predefined semantics/behaviours to a newly derived element
+- `task` attaches one or more predefined semantics/behaviours to a newly derived element
 
-There are (so far) a dozen existing `semantic`s
+There are (so far) a dozen existing `task`s
 - `parents` the values refer to potential element types the declared text element might occur within
 - `children` the values refer to potential element types knows to occur as children of the declared text element
 - `default` refers to the element type used when a value is given without type
@@ -20,8 +20,8 @@ There are (so far) a dozen existing `semantic`s
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
 ```
-\element[\type text \semantic text \implicit type]
-\element[\type meta \semantic meta \implicit type]
+\element[\type text \task text \implicit type]
+\element[\type meta \task meta \implicit type]
 ```
 To keep the distinction as fundamental basis appears to be clearer. However, `text` and `con-text` should be assumed they would be declared as given above. As such they both `implicit` expect `type` so a new text element type can be given as:
 
