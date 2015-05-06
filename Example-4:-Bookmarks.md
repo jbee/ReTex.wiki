@@ -5,7 +5,7 @@
  \has tag
 ]
 \meta[tag]
-\meta[site]
+\meta[site \kind id]
 ```
 
 Usage:
