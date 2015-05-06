@@ -7,12 +7,12 @@ This version uses
 
 ```
 \book[
-  \title Nineteen Eighty-Four
-  \author George Orwell
+  \title    Nineteen Eighty-Four
+  \author   George Orwell
   \language English
-  \genre negative utopian, dystopian, fiction 
-  \tone dark, frustrated, pessimistic
-  \source "http://www.sparknotes.com/lit/1984/facts.html"
+  \genre    negative utopian, dystopian, fiction 
+  \tone     dark, frustrated, pessimistic
+  \source   "http://www.sparknotes.com/lit/1984/facts.html"
 ]
 \part?[\book: ~ \no: > ]
 ```
@@ -35,8 +35,8 @@ Alternatively the parts might be described _embedded_ within the book.
 
 ```
 \book[
-  \title Nineteen Eighty-Four
-  \author George Orwell
+  \title    Nineteen Eighty-Four
+  \author   George Orwell
   \language English
 ]
 \part[Part One]
@@ -64,11 +64,11 @@ How are the pairs for books defined itself? Here we do encode what we belief is 
 
 ```
 \text[
-  \type book
+  \type    book
   \enfolds part, chapter
-  \has title
-  \has author
-  \has ISBN
+  \has     title
+  \has     author
+  \has     ISBN
 ]
 
 \text[
@@ -85,10 +85,10 @@ How are the pairs for books defined itself? Here we do encode what we belief is 
 \meta[default  \kind default]
 \meta[implicit \kind implicit]
 
-\meta[author   \kind name ]
-\meta[title    \kind name ]
-\meta[heading  \kind descriptor ]
-\meta[no       \kind counter ]
+\meta[author   \kind name]
+\meta[title    \kind name]
+\meta[heading  \kind descriptor]
+\meta[no       \kind numbering]
 ```
 
 It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`meta`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but [[wiki|Example-2:-A-Wiki]];
