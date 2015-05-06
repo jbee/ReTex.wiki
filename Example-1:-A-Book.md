@@ -1,10 +1,5 @@
 This example describes how a book could be split up in several documents.
 
-This version uses 
-- `~` is the self reference (or more correct the innermost parent - that is context - value for the same key).
-- a value ends at the next recognized _key_ of form `[a-z ]+:`
-- `"` quotes for values that should have leading or tailing white-space or include text that would otherwise be misinterpreted as pairs. To quote in quotes multi-quotes as `""` or `"""` are used.
-
 ```
 \book[
   \title    Nineteen Eighty-Four
@@ -16,17 +11,14 @@ This version uses
 ]
 \part?[\book: ~ \no: > ]
 ```
+- The `part`s are listed by querying all parts of same `book` ordered by their `no` in ascending order.
 
-- The `book` is attributed with a `author` and `original language` reference.
-- The content of the book is similar to its title `Nineteen Eighty-Four`
-- A order list of content is included where _it_ is the `part` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
-
+A `part` would be:
 ```
-\part[
+\part[Part One
   \no #1
   \book Nineteen Eighty-Four
 ]
-\heading Part One
 \chapter?[\book ~ \part ~ ]
 ```
 - A order list of content is included where _it_ is the `chapter` pair and that has a `book` pair with same value as this `+book` and a `no` pair used to sort the included documents by ascending value.
@@ -49,8 +41,7 @@ Alternatively the parts might be described _embedded_ within the book.
 - the `chapter`s of a part are those with same `book` and `part`. How `book` and `part` are identified is also derived from the pairs. A pair can extend `unique` to indicate that it is known to be a unique (globally unambiguous) value. If such pair does not exits a `name` extending pair is use such as `title` is. These must not be unique but are expected to in context. What context here just means that e.g. a `chapter` refers to the title by the attribute `book` and `title` is the name of a `book` (not a `car` or such). So if two books have that title we get a clash.
 
 ```
-\chapter[\no #1 \part #1 \book Nineteen Eighty-Four]
-\heading Chapter 1
+\chapter[Chapter 1 \no #1 \part #1 \book Nineteen Eighty-Four]
 \paragraph
 
 It was a bright cold day in April, and the clocks were striking thirteen. Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, slipped quickly through the glass doors of Victory Mansions, though not quickly enough to prevent a swirl of gritty dust from entering along with him.
