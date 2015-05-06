@@ -9,8 +9,8 @@ There are 2 existing `meta`s:
 There are (so far) a dozen existing `kind`s
 - `above` types of potential text elements at a higher level
 - `below` types of potential text elements at a lower level (nested elements)
-- `default` refers to the text element type used when a value is given without type
-- `implicit` refers to the element type used for first parameter when no type is specified
+- `default` type of the text element used when nested plain text is given without type
+- `implicit` type of element for first parameter when no type is specified
 - `id` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
