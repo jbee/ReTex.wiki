@@ -1,12 +1,12 @@
-There are 3 existing sorts of elements:
+There are two existing sorts of elements:
 - `text`: describes textual content that might be a whole (document) or a part within some
 - `meta`: describes non-contentual _meta data_ in form of key value pairs that are attached to `text` blocks.
 
-There are 2 existing `meta`s:
+There are two existing `meta`s:
 - `type` gives a identity to newly derived elements
 - `kind` attaches one or more predefined semantics/behaviours to a newly derived `meta`
 
-There are (so far) a dozen existing `kind`s
+There are (so far) several existing `kind`s
 - `within` types of potential text elements at a higher level
 - `encloses` types of potential text elements at a lower level (nested elements)
 - `default` type of the text element used when nested plain text is given without type
