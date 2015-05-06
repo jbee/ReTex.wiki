@@ -18,6 +18,34 @@ The following three `kind`s are alternatives for labelling `meta`s:
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
 
+New types of `text` and `meta` are derived as follows
+```
+\text[book]
+\meta[author]
+```
+what is short version (utilising `implicit`s) for
+```
+\text[\type book]
+\meta[\type author]
+```
+This can be continued to build trees of types
+```
+\text[part \default heading]
+\part[index]
+\part[preface]
+\part[appendix]
+```
+That would be used like so
+```
+\book
+\index[Table of Contents]
+\preface[Preface]
+\appendix[Appendix A]
+\appendix[Appendix B]
+```
+
+
+
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
 ```
