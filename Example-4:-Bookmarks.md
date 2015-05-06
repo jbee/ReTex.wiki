@@ -4,7 +4,7 @@
  \expect site
  \encloses tag
 ]
-\con-text[\type tag]
+\meta[tag]
 ```
 
 Usage:
