@@ -20,10 +20,10 @@ There are (so far) a dozen existing `semantic`s
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
 ```
-\element[\type text \semantic text \begin type]
-\element[\type meta \semantic meta \begin type]
+\element[\type text \semantic text \implicit type]
+\element[\type meta \semantic meta \implicit type]
 ```
-To keep the distinction as fundamental basis appears to be clearer. However, `text` and `con-text` should be assumed they would be declared as given above. As such they both `begin` with `type` so a new text element type can be given as:
+To keep the distinction as fundamental basis appears to be clearer. However, `text` and `con-text` should be assumed they would be declared as given above. As such they both `implicit` expect `type` so a new text element type can be given as:
 
 ```
 \text[bookmark \has tag]
