@@ -79,18 +79,18 @@ How are the pairs for books defined itself? Here we do encode what we belief is 
   \has heading
 ]
 
-\structure[\type within \semantic parents ]
-\structure[\type enfolds \semantic children ]
-\con-text[\type has ]
-\con-text[\type default \semantic implicit ]
+\meta[within \semantic parents ]
+\meta[enfolds \semantic children ]
+\meta[has \semantic about]
+\meta[default \semantic implicit ]
 
-\con-text[\type author \semantic name ]
-\con-text[\type title \semantic name ]
-\con-text[\type heading \semantic descriptor ]
-\con-text[\type no \semantic counter ]
+\meta[author \semantic name ]
+\meta[title \semantic name ]
+\meta[heading \semantic descriptor ]
+\meta[no \semantic counter ]
 ```
 
-It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`con-text`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but [[wiki|Example-2:-A-Wiki]];
+It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`meta`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but [[wiki|Example-2:-A-Wiki]];
 
 Questions that should be answered by the con-text are:
 - is a unit of text a whole or a part of a whole?
