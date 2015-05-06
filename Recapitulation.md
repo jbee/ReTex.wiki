@@ -7,8 +7,8 @@ There are 2 existing `meta`s:
 - `task` attaches one or more predefined semantics/behaviours to a newly derived element
 
 There are (so far) a dozen existing `task`s
-- `parents` the values refer to potential element types the declared text element might occur within
-- `children` the values refer to potential element types knows to occur as children of the declared text element
+- `super` the values refer to potential element types the declared text element might be nested within
+- `sub` the values refer to potential element types that might be nested within the declared text element
 - `default` refers to the element type used when a value is given without type
 - `implicit` refers to the element type used for first parameter when no type is specified
 - `id` a globally unique value used to refer to the element of text it belongs to
