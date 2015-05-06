@@ -1,10 +1,11 @@
 ```
 \text[
  \type bookmark
- \expect site
- \encloses tag
+ \implicit site
+ \has tag
 ]
 \meta[tag]
+\meta[site]
 ```
 
 Usage:
