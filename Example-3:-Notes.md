@@ -1,4 +1,4 @@
-```
+```latex
 \text[
   \type note
   \enfolds [section paragraph]
@@ -13,7 +13,7 @@
 ```
 
 Usage:
-```
+```latex
 \par Here we have a paragraph containing \[^1]{a footnote} marked inline.
 
 \footnote[^1] The footnote is: this text...
