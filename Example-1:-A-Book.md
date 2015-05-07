@@ -103,9 +103,17 @@ A longer version of the example:
 
 \part[Part One]
 \chapter[Chapter 1]
-It was a bright cold day in April, and the clocks were striking thirteen. Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, slipped quickly through the glass doors of Victory Mansions, though not quickly enough to prevent a swirl of gritty dust from entering along with him.
+It was a bright cold day in April, and the clocks were striking thirteen. 
+Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, 
+slipped quickly through the glass doors of Victory Mansions, 
+though not quickly enough to prevent a swirl of gritty dust from entering along with him.
 
-The hallway smelt of boiled cabbage and old rag mats. At one end of it a coloured poster, too large for indoor display, had been tacked to the wall. It depicted simply an enormous face, more than a metre wide: the face of a man of about forty-five, with a heavy black moustache and ruggedly handsome features. Winston made for the stairs. It was no use trying the lift. Even at the best of times it was seldom working, and at present the electric current
+The hallway smelt of boiled cabbage and old rag mats. 
+At one end of it a coloured poster, too large for indoor display, had been tacked to the wall. 
+It depicted simply an enormous face, more than a metre wide: the face of a man of about forty-five, 
+with a heavy black moustache and ruggedly handsome features. 
+Winston made for the stairs. It was no use trying the lift. 
+Even at the best of times it was seldom working, and at present the electric current
 
 ...
 
@@ -115,13 +123,18 @@ The hallway smelt of boiled cabbage and old rag mats. At one end of it a coloure
 
 ...
 
-Suddenly he began writing in sheer panic, only imperfectly aware of what he was setting down. His small but childish handwriting straggled up and down the page, shedding first its capital letters and finally even its full stops:
+Suddenly he began writing in sheer panic, only imperfectly aware of what he was setting down. 
+His small but childish handwriting straggled up and down the page, 
+shedding first its capital letters and finally even its full stops:
 
 \letter 
-April 4th, 1984. Last night to the flicks. All war films. One very good one of a ship full of refugees being bombed somewhere in the Mediterranean. Audience much amused by shots of ...
+April 4th, 1984. Last night to the flicks. All war films. 
+One very good one of a ship full of refugees being bombed somewhere in the Mediterranean. 
+Audience much amused by shots of ...
 
 ...
 
 \chapter[Chapter 2]
-As he put his hand to the door-knob Winston saw that he had left the diary open on the table. DOWN WITH BIG BROTHER was written all over it, in letters almost big enough to be legible ...
+As he put his hand to the door-knob Winston saw that he had left the diary open on the table. 
+DOWN WITH BIG BROTHER was written all over it, in letters almost big enough to be legible ...
 ```
