@@ -67,8 +67,8 @@ Cats are \[animal]{animals} that...
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
 ```latex
-\element[\type text \task text \implicit type]
-\element[\type meta \task meta \implicit type]
+\element[\type text \kind text \implicit type]
+\element[\type meta \kind meta \implicit type]
 ```
 To keep the distinction as fundamental basis appears to be clearer. However, `text` and `meta` should be assumed they would be declared as given above. As such they both `implicit` expect `type` so a new text element type can be given as:
 
