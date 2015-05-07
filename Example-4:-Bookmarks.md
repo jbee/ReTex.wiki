@@ -1,4 +1,4 @@
-```
+```latex
 \text[
  \type bookmark
  \implicit site
@@ -9,12 +9,12 @@
 ```
 
 Usage:
-```
+```latex
 \bookmark["http://foo.bar" \tag java, programming, types]
 ```
 
 List all bookmarks tagged `foo`
 
-```
+```latex
 \bookmark?[\tag foo]
 ```
