@@ -47,7 +47,7 @@ That would be used like so
 A link in a wiki would be embedded as follows
 ```
 \wiki
-A cat is an \link[animal] that...
+A cat is an \[\page animal]{animal} that...
 ```
 
 
@@ -65,6 +65,7 @@ To keep the distinction as fundamental basis appears to be clearer. However, `te
 ``` 
 
 - The syntax uses backslash `\` to indicate the usage of an element, as for example `\text`.
+- `\[`..`]` [`{`..`}`] is used for inline text blocks (simply a text without a type)
 - Values can be quoted to avoid misinterpretation with single `"`, double `""` or triple quotes `"""`.
 - `~` refers to the value of the closest enclosing element of same type
 - `?` after the text element indicates that the `[...]` describe a query (is not setting metas)
