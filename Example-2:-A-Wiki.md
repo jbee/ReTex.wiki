@@ -1,4 +1,4 @@
-```
+```latex
 \wiki[Author] 
 An author is...
 
@@ -19,7 +19,7 @@ The above table is also within the subsection.
 - the second speciality of the syntax is that parameters to a block are specified within square brackets, there could be a default. So `[A]` is expanded to `[\heading A]` as `\heading` would be the default here.
 
 Again how would the wiki itself be defined?
-```
+```latex
 \text[
   \type wiki
   \implicit heading
