@@ -11,6 +11,7 @@ There are (so far) several existing `kind`s:
 - `encloses` types of potential text elements at a lower level (nested elements)
 - `default` type of the text element used when nested plain text is given without type
 - `implicit` type of element for first parameter when no type is specified
+- `inline` type of the meta element inferred for inline text `\[` first parameter
 - `numbering` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
 
 The following three `kind`s are alternatives for labelling `meta`s:
