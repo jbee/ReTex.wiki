@@ -25,17 +25,19 @@ The following `kind`s describe properties of the value of `meta` attrubutes:
 - `ref` a reference like a hyper-link 
 
 New types of `text` and `meta` are derived as follows
-```
+```latex
 \text[book]
 \meta[author]
 ```
+
 what is short version (utilising `implicit`s) for
-```
+```latex
 \text[\type book]
 \meta[\type author]
 ```
+
 This can be continued to build trees of types
-```
+```latex
 \text[part \default heading]
 \part[\type index]
 \part[\type preface]
@@ -43,7 +45,7 @@ This can be continued to build trees of types
 ```
 
 This would be used like so
-```
+```latex
 \book[\author Dr. No]
 \index[Table of Contents]
 \preface[Preface]
@@ -52,7 +54,7 @@ This would be used like so
 ```
 
 A link in a wiki would be embedded as follows
-```
+```latex
 \text[wiki \inline link]
 \meta[link \kind rel]
 
@@ -63,13 +65,13 @@ Cats are \[animal]{animals} that...
 
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
-```
+```latex
 \element[\type text \task text \implicit type]
 \element[\type meta \task meta \implicit type]
 ```
 To keep the distinction as fundamental basis appears to be clearer. However, `text` and `meta` should be assumed they would be declared as given above. As such they both `implicit` expect `type` so a new text element type can be given as:
 
-```
+```latex
 \text[bookmark \has tag]
 \meta[tag]
 ``` 
