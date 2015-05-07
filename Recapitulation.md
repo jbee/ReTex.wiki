@@ -52,6 +52,7 @@ This would be used like so
 \appendix[Appendix A]
 \appendix[Appendix B]
 ```
+While `meta` attributes are _nested_ within the square brackets of the `text` element they belong to the `text` elements themselves are never written as nested structures. If two subsequent `text` are nested or not is instead derived from their declaration. If no such exists they are assumed to be on the same level (and therefore they would not nest).
 
 A link in a wiki would be embedded as follows
 ```latex
