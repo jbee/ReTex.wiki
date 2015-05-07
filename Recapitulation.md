@@ -4,7 +4,7 @@ There are two existing sorts of elements:
 
 There are two existing `meta`s:
 - `type` gives a identity to newly derived elements
-- `kind` attaches one or more predefined semantics/behaviours to a newly derived `meta`
+- `kind` attaches predefined semantics/behaviours to a newly derived `meta`
 
 There are two `kind`s to describe text structure:
 - `within` types of potential text elements at a higher level
