@@ -14,16 +14,11 @@
 
 Usage:
 ```
-\footnote[^1] Text below
+\par Here we have a paragraph containing \[^1]{a footnote} marked inline.
 
-\remark[X] Is this really useful?
+\footnote[^1] The footnote is: this text...
 
-\remark[Y] 
-This now has multiple paragraphs. This is the first one.
+\par allow to use in-line \[^2]{to mark a text section to comment on} within text.
 
-And the second one.
-
-\section allow to use {inline to mark a text section to comment on}^1 within a longer paragraph.
-
-\remark[JB]^1 here is the note to the marked section...
+\remark[^2 Me] here is the note to the marked section...
 ```
