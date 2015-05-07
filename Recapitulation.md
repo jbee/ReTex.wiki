@@ -1,3 +1,5 @@
+ReTex is a declarative system to describe structured related text together with non-textual meta information.
+
 There are two existing sorts of elements:
 - `text`: describes textual content of a document (whole or part)
 - `meta`: describes non-contentual _meta data_ in form of key value pairs
