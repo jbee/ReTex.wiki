@@ -47,8 +47,10 @@ That would be used like so
 
 A link in a wiki would be embedded as follows
 ```
+\text[wiki \inline wiki]
+
 \wiki
-A cat is an \[\page animal]{animal} that...
+Cats are \[animal]{animals} that...
 ```
 
 
