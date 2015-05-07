@@ -1,6 +1,6 @@
 There are two existing sorts of elements:
-- `text`: describes textual content that might be a whole (document) or a part within some
-- `meta`: describes non-contentual _meta data_ in form of key value pairs that are attached to `text` blocks.
+- `text`: describes textual content of a document (whole or part)
+- `meta`: describes non-contentual _meta data_ in form of key value pairs
 
 There are two existing `meta`s:
 - `type` gives a identity to newly derived elements
@@ -52,7 +52,7 @@ This would be used like so
 A link in a wiki would be embedded as follows
 ```
 \text[wiki \inline link]
-\meta[link]
+\meta[link \kind rel]
 
 \wiki
 Cats are \[animal]{animals} that...
