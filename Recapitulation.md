@@ -6,18 +6,21 @@ There are two existing `meta`s:
 - `type` gives a identity to newly derived elements
 - `kind` attaches one or more predefined semantics/behaviours to a newly derived `meta`
 
-There are (so far) several existing `kind`s:
+There are two `kind`s to describe text structure:
 - `within` types of potential text elements at a higher level
 - `encloses` types of potential text elements at a lower level (nested elements)
+
+There are three `kind`s to describe inferred types:
 - `default` type of the text element used when nested plain text is given without type
 - `implicit` type of element for first parameter when no type is specified
 - `inline` type of the meta element inferred for inline text `\[` first parameter
-- `numbering` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
 
-The following three `kind`s are alternatives for labelling `meta`s:
+The following `kind`s describe properties of the value of `meta` attrubutes:
 - `unique` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
+- `numbering` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
+- `ref` a reference like a hyper-link 
 
 New types of `text` and `meta` are derived as follows
 ```
@@ -32,11 +35,12 @@ what is short version (utilising `implicit`s) for
 This can be continued to build trees of types
 ```
 \text[part \default heading]
-\part[index]
-\part[preface]
-\part[appendix]
+\part[\type index]
+\part[\type preface]
+\part[\type appendix]
 ```
-That would be used like so
+
+This would be used like so
 ```
 \book[\author Dr. No]
 \index[Table of Contents]
@@ -47,7 +51,8 @@ That would be used like so
 
 A link in a wiki would be embedded as follows
 ```
-\text[wiki \inline wiki]
+\text[wiki \inline link]
+\meta[link]
 
 \wiki
 Cats are \[animal]{animals} that...
