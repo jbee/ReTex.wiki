@@ -127,12 +127,11 @@ Suddenly he began writing in sheer panic, only imperfectly aware of what he was 
 His small but childish handwriting straggled up and down the page, 
 shedding first its capital letters and finally even its full stops:
 
-\letter
-\-----
+\letter{
 April 4th, 1984. Last night to the flicks. All war films. 
 One very good one of a ship full of refugees being bombed somewhere in the Mediterranean. 
 Audience much amused by shots of ...
-\-----
+}
 
 ...
 
