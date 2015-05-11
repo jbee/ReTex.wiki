@@ -23,7 +23,7 @@ The following `kind`s describe properties of the value of `meta` attrubutes:
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
 - `numbering` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
 - `link` a link to an _external_ target (like a hyper-link)
-- `ref` a reference to an _internal_ target (local to the same document)
+- `ref` a reference to an _internal_ target (a kind of unique key within the document used to _connect_ text blocks logically)
 
 New types of `text` and `meta` are derived as follows
 ```latex
