@@ -102,4 +102,4 @@ To keep the distinction as fundamental basis appears to be clearer. However, `te
 - `^n` pushes/pulls a text section (start/end mark) value to or from a register `n`
 - `>` sorts ascending (in query)
 - `<` sorts descending (in query)
-- `{` `}` encloses inline text section that should be pushed to a register so they can be referred to
+- `{` `}` encloses the _body_ of a text element. In case of an in-line text element this is the text section it covers. Real block text element may use this to resolve ambiguities or supply the structure fore sure.
