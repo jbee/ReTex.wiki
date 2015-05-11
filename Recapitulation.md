@@ -22,7 +22,8 @@ The following `kind`s describe properties of the value of `meta` attrubutes:
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
 - `numbering` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
-- `ref` a reference like a hyper-link 
+- `link` a link to an _external_ target (like a hyper-link)
+- `ref` a reference to an _internal_ target (local to the same document)
 
 New types of `text` and `meta` are derived as follows
 ```latex
@@ -99,7 +100,6 @@ To keep the distinction as fundamental basis appears to be clearer. However, `te
 - `~` refers to the value of the closest enclosing element of same type
 - `?` after the text element indicates that the `[...]` describe a query (is not setting metas)
 - `#` starts values meant as numeric number instead of text
-- `^n` pushes/pulls a text section (start/end mark) value to or from a register `n`
 - `>` sorts ascending (in query)
 - `<` sorts descending (in query)
 - `{` `}` encloses the _body_ of a text element. In case of an in-line text element this is the text section it covers. Real block text element may use this to resolve ambiguities or supply the structure fore sure.
