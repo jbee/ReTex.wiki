@@ -54,18 +54,17 @@ This would be used like so
 ```
 While `meta` attributes are _nested_ within the square brackets of the `text` element they belong to the `text` elements themselves are never written as nested structures. If two subsequent `text` are nested or not is instead derived from their declaration. If no such exists they are assumed to be on the same level (and therefore they would not nest).
 
-There might arise cases of ambiguity where it is unclear what text elements are nested within another one. In such cases `\---` is used before and after the the nested text elements.
+There might arise cases of ambiguity where it is unclear what text elements are nested within another one. In such cases the _body_ of an text element can be enclosed in curly brackets `{...}` like it is done with in-line blocks.
 
 ```latex
 \section[Something]
 A paragraph in the section...
 
-\letter
-\---
+\letter{
 A paragraph within the letter
 
 An a second one
-\---
+}
 
 Another paragraph within the section. 
 The number of minuses can be varied to distinguish marks on multiple levels.
