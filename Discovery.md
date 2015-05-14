@@ -217,4 +217,5 @@ This data describes how a certain view looks. For example the RFC text style wou
 ]
 ```
 This is a formal description how to format the RFC target.
-Surely a text processor must support quite some options to allow configuration to match RFC.
+Surely a text processor must support quite some options to allow configuration to match the RFC style.
+Yet the presentation is an aspect on its on. It is neither text nor an information about the text. Presentation is a choice of the reader not the writer. The same information given as text and meta can be viewed in different formats dependent on the readers preferences. But the writer might give a view as a suggestion on how (s)he intended the information to be viewed or how it is viewed best in the writers opinion. 
