@@ -200,3 +200,21 @@ a system that expects certain attributes can use them to apply rendering.
 			markup: _,
 			tag: em
 		]
+
+### Views
+A third root element could be `view` or `style` or `layout`. 
+This data describes how a certain view looks. For example the RFC text style would be
+
+```latex
+\view[
+  \type RFC
+  \kind text
+  \linelength 72
+  \headerspace 1
+  \parmargin 4 1
+  \parindent 0  
+  ...
+]
+```
+This is a formal description how to format the RFC target.
+Surely a text processor must support quite some options to allow configuration to match RFC.
