@@ -1,24 +1,26 @@
 ReTex is a declarative system to describe structured related text together with non-textual meta information.
 
-There are two existing sorts of elements:
+There are two build-in sorts of elements:
 - `text`: describes textual content of a document (whole or part)
 - `meta`: describes non-contentual _meta data_ in form of key value pairs
 
-There are two existing `meta`s:
+There are two build-in `meta`s:
 - `type` gives a identity to newly derived elements
 - `kind` attaches predefined semantics/behaviours to a newly derived `meta`
 
-There are three `kind`s to describe structure:
+There are 11 build-in `kind` semantics.
+
+Three `kind`s to describe structure:
 - `below` types of potential text elements at a higher level
 - `above` types of potential text elements at a lower level (nested elements)
 - `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also below) it usually occurs below that parent or (if also above) there is at least one nested element of that kind. If a meta refers to a expected text element it means that it usually occurs with those (can be more than once).
 
-There are three `kind`s to describe implicit or inferred types:
+Another three `kind`s to describe implicitly given (inferred) types:
 - `bare` type of a initial parameter without a specified key/type
 - `default` type of the text element used when nested plain text is given without type
 - `inline` type of the meta element inferred for in-line text `\[` first parameter
 
-The following `kind`s describe properties of the value of `meta` attributes:
+And the following `kind`s to describe other properties of `meta` values:
 - `guid` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
 - `inc` indicates the meta element that has an implicitly defined value incrementing on each occurrence of same element if not explicitly defined differently.
