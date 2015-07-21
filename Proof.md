@@ -22,6 +22,6 @@ to get there.
 \toc?[\book ~ \chapter ?](
   [no, chapter, 
     [no, section,
-	no, paragraph]]
+      no, paragraph]]
 )
 ```
