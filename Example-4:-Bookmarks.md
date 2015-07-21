@@ -1,11 +1,11 @@
 ```latex
 \text[
  \type bookmark
- \implicit site
- \has tag
+ \bare site
+ \expect tag
 ]
 \meta[tag]
-\meta[site \kind unique]
+\meta[site \kind guid]
 ```
 
 Usage:
