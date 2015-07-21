@@ -8,16 +8,17 @@ There are two existing `meta`s:
 - `type` gives a identity to newly derived elements
 - `kind` attaches predefined semantics/behaviours to a newly derived `meta`
 
-There are two `kind`s to describe text structure:
+There are three `kind`s to describe structure:
 - `within` types of potential text elements at a higher level
 - `encloses` types of potential text elements at a lower level (nested elements)
+- `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also within) it usually occurs under that parent or (if also encloses) there is at least one nested element of that kind
 
 There are three `kind`s to describe inferred types:
 - `default` type of the text element used when nested plain text is given without type
 - `implicit` type of element for first parameter when no type is specified
-- `inline` type of the meta element inferred for inline text `\[` first parameter
+- `inline` type of the meta element inferred for in-line text `\[` first parameter
 
-The following `kind`s describe properties of the value of `meta` attrubutes:
+The following `kind`s describe properties of the value of `meta` attributes:
 - `unique` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
@@ -91,7 +92,7 @@ Conceptually this can be simplified by just having one root `element` and derive
 To keep the distinction as fundamental basis appears to be clearer. However, `text` and `meta` should be assumed they would be declared as given above. As such they both `implicit` expect `type` so a new text element type can be given as:
 
 ```latex
-\text[bookmark \has tag]
+\text[bookmark \expect tag]
 \meta[tag]
 ``` 
 
