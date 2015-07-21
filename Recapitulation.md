@@ -15,7 +15,7 @@ There are three `kind`s to describe structure:
 
 There are three `kind`s to describe inferred types:
 - `default` type of the text element used when nested plain text is given without type
-- `implicit` type of element for first parameter when no type is specified
+- `bare` type of element for first parameter when no type is specified
 - `inline` type of the meta element inferred for in-line text `\[` first parameter
 
 The following `kind`s describe properties of the value of `meta` attributes:
@@ -32,7 +32,7 @@ New types of `text` and `meta` are derived as follows
 \meta[author]
 ```
 
-what is short version (utilising `implicit`s) for
+what is short version (utilising `bare`s) for
 ```latex
 \text[\type book]
 \meta[\type author]
@@ -86,10 +86,10 @@ Cats are \[animal]{animals} that...
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
 ```latex
-\element[\type text \kind text \implicit type]
-\element[\type meta \kind meta \implicit type]
+\element[\type text \kind text \bare type]
+\element[\type meta \kind meta \bare type]
 ```
-To keep the distinction as fundamental basis appears to be clearer. However, `text` and `meta` should be assumed they would be declared as given above. As such they both `implicit` expect `type` so a new text element type can be given as:
+To keep the distinction as fundamental basis appears to be clearer. However, `text` and `meta` should be assumed they would be declared as given above. As such they both `bare` expect `type` so a new text element type can be given as:
 
 ```latex
 \text[bookmark \expect tag]
