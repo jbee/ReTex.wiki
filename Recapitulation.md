@@ -22,7 +22,7 @@ The following `kind`s describe properties of the value of `meta` attrubutes:
 - `name` a not necessarily unique value used to refer to the element of text named
 - `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
 - `numbering` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
-- `link` a link to an _external_ target (like a hyper-link)
+- `rel` a relation to an _external_ target (like a hyper-link)
 - `ref` a reference to an _internal_ target (a kind of unique key within the document used to _connect_ text blocks logically)
 
 New types of `text` and `meta` are derived as follows
@@ -44,6 +44,7 @@ This can be continued to build trees of types
 \part[\type preface]
 \part[\type appendix]
 ```
+The `default` is _inherited_ from `part` (for `index`, `preface` and `appendix`) as it is not specified otherwise.
 
 This would be used like so
 ```latex
