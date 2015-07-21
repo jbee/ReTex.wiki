@@ -65,13 +65,15 @@ How are the pairs for books defined itself? Here we do encode what we belief is 
 \text[
   \type    chapter
   \below   book, part
-  \above   section, paragraph
+  \above   heading, section, paragraph
   \default paragraph
   \expect  heading
 ]
 
 \text[
   \type   heading
+  \above  []
+  \expect []
 ]
 
 \meta[below   \kind below]
