@@ -11,7 +11,7 @@ There are two existing `meta`s:
 There are three `kind`s to describe structure:
 - `under` types of potential text elements at a higher level
 - `above` types of potential text elements at a lower level (nested elements)
-- `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also under) it usually occurs under that parent or (if also above) there is at least one nested element of that kind
+- `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also under) it usually occurs under that parent or (if also above) there is at least one nested element of that kind. If a meta refers to a expected text element it means that it usually occurs with those (can be more than once).
 
 There are three `kind`s to describe implicit or inferred types:
 - `bare` type of a initial parameter without a specified key/type
