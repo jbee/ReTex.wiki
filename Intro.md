@@ -82,7 +82,10 @@ A link in a wiki would be embedded as follows
 \wiki
 Cats are \[animal]{animals} that...
 ```
-
+When multiple different types of in-line text is used all but the `inline` default has to specify the type explicitly.
+```latex
+The \[\type a \href https://translate.google.com/#en/de/cat]{translation} is...
+```
 
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
