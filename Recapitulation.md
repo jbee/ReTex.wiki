@@ -19,10 +19,10 @@ There are three `kind`s to describe implicit or inferred types:
 - `inline` type of the meta element inferred for in-line text `\[` first parameter
 
 The following `kind`s describe properties of the value of `meta` attributes:
-- `unique` a globally unique value used to refer to the element of text it belongs to
+- `guid` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
-- `descriptor` marks text elements that are descriptive; meaning they are more relevant when searching for text (like a heading) 
-- `numbering` indicates the property that has an implicitly defined value incrementing on each occurrence of same element if not defined otherwise.
+- `sum` a text elements that is especially descriptive/representative (these are e.g. more relevant when searching for text, like a heading)
+- `inc` indicates the meta element that has an implicitly defined value incrementing on each occurrence of same element if not explicitly defined differently.
 - `rel` a relation to an _external_ target (like a hyper-link)
 - `ref` a reference to an _internal_ target (a kind of unique key within the document used to _connect_ text blocks logically)
 
