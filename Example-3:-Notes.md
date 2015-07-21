@@ -1,12 +1,12 @@
 ```latex
 \text[
   \type note
-  \enfolds [section paragraph]
+  \above [section paragraph]
   \default paragraph
 ]
 
-\note[\type remark \implicit by]
-\note[\type footnote \implicit no]
+\note[\type remark   \bare by]
+\note[\type footnote \bare no]
 
 \meta[by]
 \meta[no]
