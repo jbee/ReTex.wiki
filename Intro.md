@@ -13,7 +13,12 @@ There are 11 build-in `kind` semantics.
 Three `kind`s to describe structure:
 - `below` types of potential text elements at a higher level
 - `above` types of potential text elements at a lower level (nested elements)
-- `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also below) it usually occurs below that parent or (if also above) there is at least one nested element of that kind. If a meta refers to a expected text element it means that it usually occurs with those (can be more than once).
+- `expect` (declaring - expected)
+ - for `meta` - `meta`: usually is declared in combination with (an)other meta(s)
+ - for `meta` - `text`: this meta usually occurs as meta to the expected text type(s)
+ - for `text` - `meta`: usually has a meta of the expected type
+ - for `text` - `text` (expected also in `below`): expected usually occurs below this text element
+ - for `text` - `text` (expected also in `above`): there is at least one nested element of that type. 
 
 Another three `kind`s to describe implicitly given (inferred) types:
 - `bare` type of a initial parameter without a specified key/type
