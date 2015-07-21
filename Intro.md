@@ -56,9 +56,9 @@ This would be used like so
 \appendix[Appendix A]
 \appendix[Appendix B]
 ```
-While `meta` attributes are _nested_ within the square brackets of the `text` element they belong to the `text` elements themselves are never written as nested structures. If two subsequent `text` are nested or not is instead derived from their declaration. If no such exists they are assumed to be on the same level (and therefore they would not nest).
+`meta` attributes are _logically nested_ within the square brackets of the `text` element they belong to. `text` elements are not written as nested structures. Whether or not two subsequent `text`s are nested is  derived from their declarations structural meta attributes. If no such exists they are assumed to be on the same level (and therefore they would not nest).
 
-There might arise cases of ambiguity where it is unclear what text elements are nested within another one. In such cases the _body_ of an text element can be enclosed in curly brackets `{...}` like it is done with in-line blocks.
+There might arise cases of ambiguity where it is unclear what text elements are nested within another one. In such cases the _body_ of an text element can be enclosed in curly brackets `{...}` (like it is done with in-line blocks as shown shortly).
 
 ```latex
 \section[Something]
