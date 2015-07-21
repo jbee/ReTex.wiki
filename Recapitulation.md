@@ -21,7 +21,6 @@ There are three `kind`s to describe implicit or inferred types:
 The following `kind`s describe properties of the value of `meta` attributes:
 - `guid` a globally unique value used to refer to the element of text it belongs to
 - `name` a not necessarily unique value used to refer to the element of text named
-- `sum` a text elements that is especially descriptive/representative (these are e.g. more relevant when searching for text, like a heading)
 - `inc` indicates the meta element that has an implicitly defined value incrementing on each occurrence of same element if not explicitly defined differently.
 - `rel` a relation to an _external_ target (like a hyper-link)
 - `ref` a reference to an _internal_ target (a kind of unique key within the document used to _connect_ text blocks logically)
