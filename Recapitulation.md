@@ -9,9 +9,9 @@ There are two existing `meta`s:
 - `kind` attaches predefined semantics/behaviours to a newly derived `meta`
 
 There are three `kind`s to describe structure:
-- `within` types of potential text elements at a higher level
-- `encloses` types of potential text elements at a lower level (nested elements)
-- `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also within) it usually occurs under that parent or (if also encloses) there is at least one nested element of that kind
+- `under` types of potential text elements at a higher level
+- `above` types of potential text elements at a lower level (nested elements)
+- `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also under) it usually occurs under that parent or (if also above) there is at least one nested element of that kind
 
 There are three `kind`s to describe inferred types:
 - `default` type of the text element used when nested plain text is given without type
