@@ -56,30 +56,33 @@ How are the pairs for books defined itself? Here we do encode what we belief is 
 ```latex
 \text[
   \type    book
-  \enfolds part, chapter
-  \has     title
-  \has     author
-  \has     ISBN
+  \above   part, chapter
+  \expect  title
+  \expect  author
+  \expect  ISBN
 ]
 
 \text[
   \type    chapter
-  \within  book, part
-  \enfolds section, paragraph
+  \below   book, part
+  \above   section, paragraph
   \default paragraph
-  \has     heading
+  \expect  heading
 ]
 
-\meta[within   \kind within]
-\meta[enfolds  \kind enfolds]
-\meta[has      \kind about]
-\meta[default  \kind default]
-\meta[implicit \kind implicit]
+\text[
+  \type   heading
+]
+
+\meta[below   \kind below]
+\meta[above   \kind above]
+\meta[expect  \kind expect]
+\meta[default \kind default]
+\meta[bare    \kind bare]
 
 \meta[author   \kind name]
 \meta[title    \kind name]
-\meta[heading  \kind descriptor]
-\meta[no       \kind numbering]
+\meta[no       \kind inc]
 ```
 
 It has to be remembered that the notation is about text documents and their content (`text`) and meta data (`meta`). If one would want to have a document about an author as wikipedia would have the document type is not `author` but [[wiki|Example-2:-A-Wiki]];
