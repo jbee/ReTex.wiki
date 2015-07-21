@@ -13,9 +13,9 @@ There are three `kind`s to describe structure:
 - `above` types of potential text elements at a lower level (nested elements)
 - `expect` that a text or meta element usually occurs having a meta of the expected type or if the expected is itself a text it means that (if also under) it usually occurs under that parent or (if also above) there is at least one nested element of that kind
 
-There are three `kind`s to describe inferred types:
+There are three `kind`s to describe implicit or inferred types:
+- `bare` type of a initial parameter without a specified key/type
 - `default` type of the text element used when nested plain text is given without type
-- `bare` type of element for first parameter when no type is specified
 - `inline` type of the meta element inferred for in-line text `\[` first parameter
 
 The following `kind`s describe properties of the value of `meta` attributes:
