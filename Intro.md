@@ -8,7 +8,7 @@ There are two build-in `meta`s:
 - `type` gives a identity to newly derived elements
 - `kind` attaches predefined semantics/behaviours to a newly derived `meta`
 
-There are 11 build-in `kind` semantics.
+There are 13 build-in `kind` semantics.
 
 Three `kind`s to describe structure:
 - `below` types of potential text elements at a higher level
@@ -31,6 +31,8 @@ And the following `kind`s to describe other properties of `meta` values:
 - `inc` indicates the meta element that has an implicitly defined value incrementing on each occurrence of same element if not explicitly defined differently.
 - `rel` a relation to an _external_ target (like a hyper-link)
 - `ref` a reference to an _internal_ target (a kind of unique key within the document used to _connect_ text blocks logically)
+- `class` to refer to the definitions used
+- `inherit` to tell if an meta is inherited for derived text or meta elements
 
 New types of `text` and `meta` are derived as follows
 ```latex
