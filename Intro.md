@@ -92,6 +92,10 @@ When multiple different types of in-line text is used all but the `inline` defau
 ```latex
 The \[\type a \href https://translate.google.com/#en/de/cat]{translation} is...
 ```
+To shorten the `\type` can be made the `bare` of inline elements.
+```latex
+An \[x]{link} of type x, \[y]{another} of type y
+```
 
 Conceptually this can be simplified by just having one root `element` and derive the two basic elements using semantics.
 
