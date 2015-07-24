@@ -28,7 +28,9 @@ A basis could be do distinguish three sorts of texts
 - `unit` for wholes like a book, article, report, wiki page, blog entry
 - `block` for parts like a chapter, section, paragraph and so forth
 - `inline` for formatting and markup of words and phrases
-
+There might be a fourth sort in case `block` is differentiated finer into blocks that enclose other elements (like a section) and those that actually contain text (like a heading or a paragraph).
+`lines` (of text) would be the closes name that comes to mind. 
+ 
 The next level then could be 
 ```latex
 \text[unit]
