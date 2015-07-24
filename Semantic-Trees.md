@@ -41,6 +41,11 @@ The next level then could be
 \block[chapter]
 \block[section]
 \block[paragraph]
+
+\inline[bold \abbr b]
+\inline[italic \abbr i]
+\inline[underline \abbr u]
+\inline[strike-through \abbr s]
 ```
 
 In contrast to the wholes the parts cannot be associated with script only as they do appear in all sorts of documents. Same with inline. So deeper roots make most sense for sorts of wholes.
