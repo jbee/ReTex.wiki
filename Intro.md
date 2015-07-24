@@ -32,6 +32,7 @@ And the following `kind`s to describe other properties of `meta` values:
 - `rel` a relation to an _external_ target (like a hyper-link)
 - `ref` a reference to an _internal_ target (a kind of unique key within the document used to _connect_ text blocks logically)
 - `class` to refer to the definitions used
+- `abbr` declares a name alias (like `\text[paragraph \abbr par]`)
 
 New types of `text` and `meta` are derived as follows
 ```latex
