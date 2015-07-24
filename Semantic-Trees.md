@@ -23,3 +23,24 @@ By deriving all paper documents from `paper` instead of `text` those types of te
 ```
 
 All papers that represent a whole are derived from `script` that is derived from `paper` while the parts of a script like `part`, `section` and `par` are not derived from `script`.
+
+A basis could be do distinguish three sorts of texts
+- `unit` for wholes like a book, article, report, wiki page, blog entry
+- `block` for parts like a chapter, section, paragraph and so forth
+- `inline` for formatting and markup of words and phrases
+
+The next level then could be 
+```latex
+\text[unit]
+\unit[script]
+\script[book]
+\script[article]
+\script[report]
+
+\text[block]
+\block[chapter]
+\block[section]
+\block[paragraph]
+```
+
+In contrast to the wholes the parts cannot be associated with script only as they do appear in all sorts of documents. Same with inline. So deeper roots make most sense for sorts of wholes.
