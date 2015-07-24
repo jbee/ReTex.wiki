@@ -29,7 +29,7 @@ A basis could be do distinguish three sorts of texts
 - `block` for parts like a chapter, section, paragraph and so forth
 - `inline` for formatting and markup of words and phrases
 There might be a fourth sort in case `block` is differentiated finer into blocks that enclose other elements (like a section) and those that actually contain text (like a heading or a paragraph).
-`lines` (of text) would be the closes name that comes to mind. 
+`lines` (of text) would be the closes name that comes to mind. A benefit of this would be that based on the sort alone the nesting could be inferred quite correct with no help from `above` or `below`. Blocks would always nest other blocks. Same blocks do not nest. Lines do nest within blocks bot not with other lines of any kind.
  
 The next level then could be 
 ```latex
