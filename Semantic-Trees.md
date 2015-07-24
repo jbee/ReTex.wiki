@@ -9,13 +9,13 @@ The differentiation between `block` and `lines` allows to inferred nesting of el
  
 The model for typical paper documents formats could look like
 ```latex
-// core
+\\ core
 \text[unit]
 \text[block]
 \text[lines]
 \text[inline]
 
-// script
+\\ script
 \unit[script]
 \script[book]
 \script[article]
