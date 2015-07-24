@@ -119,4 +119,5 @@ To keep the distinction as fundamental basis appears to be clearer. However, `te
 - `#` starts values meant as numeric number instead of text
 - `>` sorts ascending (in query)
 - `<` sorts descending (in query)
-- `{` `}` encloses the _body_ of a text element. In case of an in-line text element this is the text section it covers. Real block text element may use this to resolve ambiguities or supply the structure fore sure.
+- `{` `}` encloses the _body_ of a text element. In case of an in-line text element this is the text section it covers. Block text element may use this to resolve ambiguities or supply the structure fore sure.
+- `\\` is followed by a comment to the end of the line
