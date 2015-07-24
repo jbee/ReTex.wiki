@@ -29,3 +29,5 @@ what would normalise to
  \par{A second one that spans multiple lines}
 }
 ```
+
+This suggest that a text (of an `text` element) ends at the start of the next element or the next blank line, but only if it did start on the same line as the text element. If a text element does not have any text an the same line the text on the next line belongs to another element that is determined from the `default` of the enclosing text element.
