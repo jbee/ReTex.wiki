@@ -1,0 +1,2 @@
+Most documents contain counters. For example all examples given throughout a paper should be numbered and referenced to. Same for tables and figures. Headings also usually should have some sort of counter.
+How does one specify this. Is this a presentation issue? In any case one needs to be able to make inter-document references.
