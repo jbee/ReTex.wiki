@@ -1,6 +1,6 @@
 **ReTex** is a declarative system to describe structured related text together with non-contentual meta information.
 
-There are two build-in sorts of elements:
+A document consists of two (build-in) sorts of elements:
 - `text`: describes textual content of a document (whole or part)
 - `meta`: describes non-contentual _meta data_ in form of key value pairs
 
