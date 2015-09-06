@@ -1,10 +1,11 @@
 The idea is to derive trees from a root appropriate for their usage. 
 
-A basis could be do distinguish three sorts of texts
+A basis could be do distinguish four sorts of texts
 - `unit` for wholes like a book, article, report, wiki page, blog entry
 - `block` for partial containers like a chapter, part, section
 - `lines` for actual sections of text like paragraph or heading
 - `inline` for formatting and markup of words and phrases
+
 The differentiation between `block` and `lines` allows to inferred nesting of elements quite okay with no help from `above` or `below`. Blocks would always nest other blocks. Same type of blocks do not nest. Lines do nest within blocks bot not with other lines of any kind.
  
 The model for typical paper documents formats could look like
