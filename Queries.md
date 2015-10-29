@@ -12,7 +12,7 @@ The value of an order are two list, first giving the attribute name sequence to 
 
 Like the `{ ... }` hold the body of text data they define the template for a query. 
 ```latex
-\part?[]{\no. \name[\fn short \len 30]}
+\part?[]{\no. \name[\fn short \len 30] \par?[]{\0[\fn count]}}
 ```
 The above would output a list of all parts with their number and name. Name is shortened to maximum of 30 characters. So in the template body one would use option brackets to define transformations.
 
